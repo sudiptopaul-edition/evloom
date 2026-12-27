@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EVLOOM Platform Dashboard — Demo Prototype</title>
+  <meta name="theme-color" content="#101B2D" />
+  <link rel="icon" type="image/png" href="assets/images/evloom-logo.png" />
+
+  <!-- Typography matching landing page -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Free Open-Source Map & Chart Libraries (No API Keys Required) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+  <!-- Branded Loading Overlay -->
+  <div class="dash-loader" id="dashLoader" aria-hidden="true">
+    <img src="assets/images/evloom-logo.png" alt="EVLOOM logo" />
+    <div class="dash-loader-bar"><span></span></div>
+    <small style="color:#94A3B8; font-size:0.76rem; letter-spacing:0.08em; text-transform:uppercase;">Loading EVLOOM Prototype</small>
+  </div>
+
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+
+  <div class="app-shell">
+    <!-- ====================================================================
+         PERSISTENT SIDEBAR
+         ==================================================================== -->
+    <aside class="sidebar" id="sidebar" aria-label="Dashboard navigation">
+      <a href="index.html" class="sidebar-brand" title="Back to EVLOOM website">
+        <img src="assets/images/evloom-logo.png" alt="EVLOOM logo" width="40" height="40" />
+        <div>
+          <div class="sb-title">EVLOOM</div>
+          <div class="sb-sub">EV Charging Network</div>
+        </div>
+      </a>
+
+      <div class="sidebar-role-pill">
+        <strong id="sidebarRoleLabel">Driver</strong>
+        <span class="demo-dot-tag">DEMO DATA</span>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav" aria-label="Role navigation"></nav>
+
+      <div class="sidebar-footer">
+        <div class="sb-profile">
+          <div class="avatar-circle" id="sbAvatar">SP</div>
+          <div class="sb-profile-info">
+            <div class="sb-profile-name" id="sbUserName">Sudipto Paul</div>
+            <div class="sb-profile-role" id="sbUserRole">Driver</div>
+          </div>
+        </div>
+        <a href="index.html" class="sb-exit">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          <span>Back to Website</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         MAIN COLUMN
+         ==================================================================== -->
+    <div class="main-col">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+          <div class="page-title-wrap">
+            <h1 class="page-title" id="topbarTitle">Overview</h1>
+            <div class="page-subtitle">
+              <span class="demo-chip">Demo Data</span>
+              <span id="topbarContext">Driver Experience · Silchar, Assam</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <label class="tb-search" aria-label="Search dashboard">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="globalSearch" placeholder="Search locations, hosts..." />
+          </label>
+
+          <!-- Visible Demo Role Switcher -->
+          <div class="role-switcher" title="Switch demo role instantly">
+            <span class="rs-label" style="color:var(--slate); font-weight:600;">Role:</span>
+            <select id="roleSelect" aria-label="Demo Role Switcher">
+              <option value="driver">Driver</option>
+              <option value="host">Individual Host</option>
+              <option value="business">Business Partner</option>
+              <option value="operator">Station Operator</option>
+            </select>
+          </div>
+
+          <!-- Interactive EVLOOM Points Indicator -->
+          <div class="popover-anchor">
+            <button type="button" class="points-pill" id="pointsBtn" aria-expanded="false" aria-controls="pointsPopover">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span class="pts-val" id="headerPointsVal">2,100</span>
+              <span class="pts-label">EVLOOM Points</span>
+            </button>
+            <div class="popover" id="pointsPopover" role="dialog" aria-label="EVLOOM Points summary">
+              <h4>EVLOOM Points &amp; Rewards</h4>
+              <p>Earn points every time you charge, refer a host or participate in the EVLOOM network. Redeem <strong>1,000 points</strong> for one eligible free charging reward.</p>
+              <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center; padding-top:10px; border-top:1px solid #E2E8F0;">
+                <span style="font-size:0.78rem; color:var(--slate);">Current balance</span>
+                <strong style="font-family:var(--font-display); color:var(--navy);" id="popoverPointsVal">2,100 pts</strong>
+              </div>
+              <button type="button" class="btn btn--lime btn--sm" id="popoverGoPoints" style="width:100%; margin-top:10px;">Manage Rewards</button>
+            </div>
+          </div>
+
+          <!-- Notifications -->
+          <div class="popover-anchor">
+            <button type="button" class="icon-btn" id="notifBtn" aria-label="Notifications" aria-expanded="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              <span class="icon-dot" id="notifDot"></span>
+            </button>
+            <div class="popover" id="notifPopover">
+              <h4>Notifications (Demo)</h4>
+              <div class="popover-list" id="notifPopoverList"></div>
+            </div>
+          </div>
+
+          <!-- Help -->
+          <div class="popover-anchor">
+            <button type="button" class="icon-btn" id="helpBtn" aria-label="Help & Demo Guide" aria-expanded="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </button>
+            <div class="popover" id="helpPopover">
+              <h4>Pitch Presentation Guide</h4>
+              <p>Use the <strong>Role</strong> switcher to jump between Driver, Host, Business Partner and Station Operator dashboards without logging out. Changes persist in your browser via localStorage.</p>
+              <button type="button" class="btn btn--outline btn--sm" id="resetDemoBtn" style="width:100%; margin-top:12px;">Reset Demo Data</button>
+            </div>
+          </div>
+
+          <!-- Profile Dropdown -->
+          <div class="popover-anchor">
+            <button type="button" class="profile-btn" id="profileBtn" aria-label="User profile menu" aria-expanded="false">
+              <span class="avatar-circle" id="topAvatar">SP</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="popover" id="profilePopover" style="width:250px;">
+              <h4>Switch Demo Role</h4>
+              <div style="display:flex; flex-direction:column; gap:4px; margin-top:8px;" id="profileRoleList">
+                <button type="button" class="popover-role-btn active" data-switch-role="driver"><span>Driver Dashboard</span><span>EV</span></button>
+                <button type="button" class="popover-role-btn" data-switch-role="host"><span>Individual Host</span><span>10%</span></button>
+                <button type="button" class="popover-role-btn" data-switch-role="business"><span>Business Partner</span><span>6%</span></button>
+                <button type="button" class="popover-role-btn" data-switch-role="operator"><span>Station Operator</span><span>37</span></button>
+              </div>
+              <div style="margin-top:10px; padding-top:10px; border-top:1px solid #E2E8F0; display:flex; flex-direction:column; gap:6px;">
+                <a href="index.html" class="btn btn--outline btn--sm" style="width:100%;">Back to Website</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dynamic View Container -->
+      <main class="main-content" id="mainView"></main>
+
+      <!-- Dashboard Footer -->
+      <footer class="dash-footer">
+        <div class="dash-footer-brand">
+          <img src="assets/images/evloom-logo.png" alt="EVLOOM" width="22" height="22" />
+          <span>EVLOOM — Powering Every Mile.</span>
+        </div>
+        <span>Interactive Pitch Prototype · Simulated Demo Data · Free OpenStreetMap Tiles &amp; Chart.js</span>
+        <span>© 2026 EVLOOM</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Generic Reusable Modal -->
+  <div class="modal-backdrop" id="dashModal" role="dialog" aria-modal="true" aria-labelledby="dashModalTitle">
+    <div class="modal-box" id="dashModalBox">
+      <div class="modal-head">
+        <div>
+          <h3 id="dashModalTitle">Details</h3>
+          <p id="dashModalSub"></p>
+        </div>
+        <button type="button" class="modal-close" id="dashModalClose" aria-label="Close modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="dashModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="dashToast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="dashToastText"></span>
+  </div>
+
+  <!-- External Free Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+  <!-- Structured Data & Dashboard Logic -->
+  <script src="js/dashboard-data.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EVLOOM — Powering Every Mile | Connected EV Charging Network</title>
+  <meta name="description" content="Discover compatible EV charging locations, connect with charging hosts and plan journeys with greater confidence through EVLOOM." />
+  <meta name="theme-color" content="#101B2D" />
+  <link rel="icon" type="image/png" href="assets/images/evloom-logo.png" />
+
+  <!-- Brand Typography: Manrope (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ======================================================================
+       NAVIGATION BAR
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-link" aria-label="EVLOOM Home">
+        <img src="assets/images/evloom-logo.png" alt="EVLOOM logo" class="brand-logo" width="36" height="36" />
+        <span class="brand-wordmark">EVLOOM</span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-nav-link>Home</a>
+        <a href="#about" class="nav-link" data-nav-link>About</a>
+        <a href="#services" class="nav-link" data-nav-link>Services</a>
+        <a href="#routeguard" class="nav-link" data-nav-link>RouteGuard</a>
+        <a href="#membership" class="nav-link" data-nav-link>Membership</a>
+        <a href="#guide" class="nav-link" data-nav-link>Guide</a>
+        <a href="#faq" class="nav-link" data-nav-link>FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="nav-search" id="navSearch">
+          <button type="button" class="nav-search-btn" id="navSearchToggle" aria-label="Search EVLOOM" aria-expanded="false" aria-controls="navSearchInput">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+          <input type="search" id="navSearchInput" class="nav-search-input" placeholder="Search..." autocomplete="off" spellcheck="false" aria-label="Search site" />
+          <div class="nav-search-dropdown" id="navSearchDropdown" role="listbox" aria-label="Search suggestions" hidden>
+            <a href="dashboard.html" class="nav-search-item" id="navDashboardSuggestion" role="option">
+              <span class="nsi-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              </span>
+              <span class="nsi-copy">
+                <strong>EVLOOM Dashboard</strong>
+                <small>Open platform demo prototype</small>
+              </span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <button type="button" class="nav-login" data-open-modal="login">Login</button>
+        <button type="button" class="nav-cta" data-open-modal="onboarding" data-onboard-role="driver">
+          <span>Get Started</span>
+          <span class="nav-cta-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" id="navToggleIcon">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-nav-links" aria-label="Mobile navigation">
+      <a href="#home" class="mobile-nav-link" data-mobile-link>Home <span>01</span></a>
+      <a href="#about" class="mobile-nav-link" data-mobile-link>About <span>02</span></a>
+      <a href="#services" class="mobile-nav-link" data-mobile-link>Services <span>03</span></a>
+      <a href="#routeguard" class="mobile-nav-link" data-mobile-link>RouteGuard <span>04</span></a>
+      <a href="#membership" class="mobile-nav-link" data-mobile-link>Membership <span>05</span></a>
+      <a href="#guide" class="mobile-nav-link" data-mobile-link>Guide <span>06</span></a>
+      <a href="#faq" class="mobile-nav-link" data-mobile-link>FAQ <span>07</span></a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <button type="button" class="btn btn--lime" data-open-modal="onboarding" data-onboard-role="driver" data-close-mobile>Get Started</button>
+      <button type="button" class="btn btn--outline-light" data-open-modal="login" data-close-mobile>Login (Demo Access)</button>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ======================================================================
+         HERO SECTION
+         ====================================================================== -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-media">
+        <img src="assets/images/hero-charging.jpg" alt="Modern EV SUV parked inside a sleek illuminated EVLOOM charging canopy at night" />
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-tint" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-top">
+          <span class="eyebrow eyebrow--hero">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            The Future of EV Charging Access
+          </span>
+
+          <h1 class="hero-title" id="hero-heading">
+            Your EV deserves<br />
+            a <span class="accent-word">smarter</span> way forward.
+          </h1>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-lead-box">
+            <p class="hero-desc">
+              Discover compatible charging locations, connect with charging hosts and plan your journeys with greater confidence through one connected EV charging network.
+            </p>
+            <div class="hero-cta-row">
+              <div class="btn-pill-group">
+                <button type="button" class="btn btn--lime" data-open-modal="finder">
+                  Explore Charging
+                </button>
+                <button type="button" class="btn-circle-arrow" data-open-modal="finder" aria-label="Open charging discovery">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </button>
+              </div>
+              <button type="button" class="btn btn--outline-light" data-open-modal="onboarding" data-onboard-role="host">
+                Become a Host
+              </button>
+            </div>
+            <p class="hero-microcopy">
+              <span class="dot" aria-hidden="true"></span>
+              One network. More places to charge. Greater confidence on every journey.
+            </p>
+          </div>
+
+          <!-- Editorial preview cards adapted from Reference 3 -->
+          <div class="hero-preview-strip" aria-label="EVLOOM platform modules">
+            <a href="#routeguard" class="hero-preview-card hero-preview-card--featured">
+              <div class="hpc-top">
+                <span class="hpc-tag">Signature Tech</span>
+                <span class="hpc-index">04</span>
+              </div>
+              <div>
+                <div class="hpc-title">RouteGuard Demo</div>
+                <p class="hpc-desc">Estimate range &amp; detect charging gaps before you depart.</p>
+              </div>
+            </a>
+            <button type="button" class="hero-preview-card" data-open-service="homehost">
+              <div class="hpc-top">
+                <span class="hpc-tag">Hosts</span>
+                <span class="hpc-index">01</span>
+              </div>
+              <div>
+                <div class="hpc-title">HomeHost</div>
+                <p class="hpc-desc">List eligible spaces &amp; manage requests.</p>
+              </div>
+            </button>
+            <button type="button" class="hero-preview-card" data-open-service="trailhub">
+              <div class="hpc-top">
+                <span class="hpc-tag">Corridors</span>
+                <span class="hpc-index">03</span>
+              </div>
+              <div>
+                <div class="hpc-title">TrailHub</div>
+                <p class="hpc-desc">Route-ready hubs for key highways.</p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ECOSYSTEM / PROSPECTIVE INTEGRATION MARQUEE
+         ====================================================================== -->
+    <section class="ecosystem-strip" aria-label="Potential network and integration ecosystem">
+      <div class="container ecosystem-header">
+        <div class="ecosystem-label-wrap">
+          <span class="ecosystem-kicker">Connected to the EV Ecosystem</span>
+          <span class="ecosystem-sublabel">Potential Network &amp; Integration Ecosystem</span>
+        </div>
+        <p class="ecosystem-desc">
+          Building a more accessible charging network through an expanding ecosystem of charging operators, vehicle manufacturers and commercial locations.
+        </p>
+      </div>
+
+      <div class="marquee-rail" role="region" aria-label="Brands and networks we aim to connect with">
+        <div class="marquee-track">
+          <div class="marquee-item"><span class="marquee-wordmark">Ather Energy</span><span class="marquee-sep" aria-hidden="true"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark marquee-wordmark--caps">OLA ELECTRIC</span><span class="marquee-sep" aria-hidden="true"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark">TVS Motor</span><span class="marquee-sep" aria-hidden="true"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark marquee-wordmark--caps">BAJAJ AUTO</span><span class="marquee-sep" aria-hidden="true"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark">Bolt.Earth</span><span class="marquee-sep" aria-hidden="true"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark marquee-wordmark--caps">KAZAM</span><span class="marquee-sep" aria-hidden="true"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark">Statiq</span><span class="marquee-sep" aria-hidden="true"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark">Tata Power EZ Charge</span><span class="marquee-sep" aria-hidden="true"></span></div>
+        </div>
+        <div class="marquee-track" aria-hidden="true">
+          <div class="marquee-item"><span class="marquee-wordmark">Ather Energy</span><span class="marquee-sep"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark marquee-wordmark--caps">OLA ELECTRIC</span><span class="marquee-sep"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark">TVS Motor</span><span class="marquee-sep"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark marquee-wordmark--caps">BAJAJ AUTO</span><span class="marquee-sep"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark">Bolt.Earth</span><span class="marquee-sep"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark marquee-wordmark--caps">KAZAM</span><span class="marquee-sep"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark">Statiq</span><span class="marquee-sep"></span></div>
+          <div class="marquee-item"><span class="marquee-wordmark">Tata Power EZ Charge</span><span class="marquee-sep"></span></div>
+        </div>
+      </div>
+
+      <p class="ecosystem-disclaimer">
+        Brands and networks we aim to connect with. Listed names represent prospective ecosystem compatibility targets, not confirmed EVLOOM partnerships.
+      </p>
+    </section>
+
+    <!-- ======================================================================
+         ABOUT EVLOOM (Reference 2 overlapping dual-image layout)
+         ====================================================================== -->
+    <section class="section section--white" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-media reveal">
+            <img src="assets/images/about-hub.jpg" alt="Minimalist EV charging station near misty green hills at twilight" class="about-img-primary" loading="lazy" />
+            <img src="assets/images/about-connector.jpg" alt="Close-up of a dark EV charging connector with subtle electric lime LED indicator" class="about-img-secondary" loading="lazy" />
+          </div>
+
+          <div class="about-copy reveal reveal-delay-1">
+            <span class="eyebrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+              About EVLOOM
+            </span>
+
+            <h2 class="section-heading" id="about-heading">
+              Making every charging <span class="muted">location count.</span>
+            </h2>
+
+            <div class="about-paragraphs">
+              <p>Electric mobility is growing, but charging accessibility remains fragmented. Drivers often need to search across different providers, locations and charging systems to find a suitable place to recharge.</p>
+              <p>At the same time, existing charging facilities at businesses and eligible locations may not reach their full potential because drivers cannot easily discover them.</p>
+              <p>EVLOOM is designed to connect these two sides. We bring EV drivers, charging hosts, commercial businesses and charging infrastructure partners together through one digital platform — making charging locations easier to discover, easier to access and more useful to the people who need them.</p>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:4px;">
+              <a href="#services" class="btn btn--outline">
+                Explore Platform
+                <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <button type="button" class="btn btn--navy" data-open-modal="onboarding" data-onboard-role="business">
+                Partner With Us
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Three Information Blocks -->
+        <div class="about-pillars reveal">
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-label">The Problem</span>
+              <span class="pillar-num">01</span>
+            </div>
+            <p>Charging accessibility, compatibility and location discovery remain challenges for EV drivers.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-label">Our Approach</span>
+              <span class="pillar-num">02</span>
+            </div>
+            <p>Connect drivers with compatible charging options through a unified digital platform.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-label">Our Vision</span>
+              <span class="pillar-num">03</span>
+            </div>
+            <p>Build a connected charging access network across underserved routes and growing EV markets.</p>
+          </article>
+        </div>
+
+        <!-- Editable Network Metrics Strip -->
+        <div class="metrics-wrap reveal">
+          <div class="metrics-meta">
+            <span class="metrics-badge"><span class="dot" aria-hidden="true"></span> Illustrative Network Metrics</span>
+            <span style="font-size:0.8rem; color:var(--slate);">Editable prototype placeholders — live totals publish at network launch.</span>
+          </div>
+          <div class="metrics-grid" id="metricsGrid">
+            <!-- Populated from EVLOOM_CONFIG.metrics in js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SERVICES SECTION
+         ====================================================================== -->
+    <section class="section section--cloud" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div class="section-head-main">
+            <span class="eyebrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              What We Offer
+            </span>
+            <h2 class="section-heading" id="services-heading">
+              More than a charging <span class="muted">station finder.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            EVLOOM combines charging discovery, host participation, commercial partnerships and journey assistance into one connected experience.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 01: HomeHost -->
+          <article class="service-card reveal">
+            <div class="service-media">
+              <img src="assets/images/service-homehost.jpg" alt="Modern residential carport with wall-mounted EV home charger and electric scooter and SUV" loading="lazy" />
+              <span class="service-num-badge">SERVICE 01</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">EVLOOM HomeHost</h3>
+              <p class="service-tagline">Your charging space. A new opportunity.</p>
+              <p class="service-desc">HomeHost allows eligible charging hosts to list their charging facilities and make available charging access discoverable to EV drivers.</p>
+              <ul class="service-features">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Host registration</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Charging location listing</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Equipment and connector details</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Availability management</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Booking requests</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Host earnings dashboard</li>
+              </ul>
+              <div class="service-footer">
+                <button type="button" class="btn btn--outline btn--sm" data-open-service="homehost">
+                  Explore HomeHost
+                  <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 02: PartnerPoint -->
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-media">
+              <img src="assets/images/service-partnerpoint.jpg" alt="Contemporary boutique hotel parking bay with minimalist EV charging pedestals at blue hour" loading="lazy" />
+              <span class="service-num-badge">SERVICE 02</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">EVLOOM PartnerPoint</h3>
+              <p class="service-tagline">Turn your location into a charging destination.</p>
+              <p class="service-desc">PartnerPoint connects hotels, restaurants, shopping centres, parking facilities, dealerships and other commercial locations with EV drivers looking for charging access.</p>
+              <ul class="service-features">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Business location listings</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Customer discovery</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Booking management</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Location visibility</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Business dashboard</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Partnership opportunities</li>
+              </ul>
+              <div class="service-footer">
+                <button type="button" class="btn btn--outline btn--sm" data-open-service="partnerpoint">
+                  Become a Partner
+                  <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 03: TrailHub -->
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-media">
+              <img src="assets/images/about-hub.jpg" alt="Sleek highway EV charging corridor hub overlooking green hills at dusk" style="object-position: 72% 48%;" loading="lazy" />
+              <span class="service-num-badge">SERVICE 03</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">EVLOOM TrailHub</h3>
+              <p class="service-tagline">Strategically placed. Ready for the journey.</p>
+              <p class="service-desc">TrailHub represents EVLOOM's strategically selected charging hubs, designed to improve access across important routes and underserved locations.</p>
+              <ul class="service-features">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Strategic charging locations</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Fast and standard charging options</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Route-oriented placement</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Charging access and payment</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Network expansion</li>
+              </ul>
+              <div class="service-footer">
+                <button type="button" class="btn btn--outline btn--sm" data-open-service="trailhub">
+                  Explore TrailHub
+                  <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 04: Signature RouteGuard Feature Card -->
+          <article class="service-card service-card--signature reveal">
+            <div class="sig-content">
+              <span class="sig-eyebrow">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Service 04 · Signature Technology
+              </span>
+              <h3 class="sig-title">EVLOOM RouteGuard</h3>
+              <p class="sig-tagline">Know your range before the road runs out.</p>
+              <p class="sig-desc">
+                RouteGuard is EVLOOM's intelligent journey-assistance concept. It helps drivers understand their estimated remaining range, identify charging gaps along their route and receive advance recommendations before entering areas with limited charging availability.
+              </p>
+              <ul class="sig-features">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Estimated battery-range monitoring</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Route-based charging availability</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Charging-gap detection</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Advance low-range warnings</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Nearest compatible recommendations</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Journey-based charging guidance</li>
+              </ul>
+              <div style="margin-top:8px; display:flex; flex-wrap:wrap; gap:12px;">
+                <a href="#routeguard" class="btn btn--lime">
+                  Explore RouteGuard
+                  <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+                </a>
+                <button type="button" class="btn btn--outline-light" data-open-service="routeguard">
+                  How Concept Works
+                </button>
+              </div>
+            </div>
+
+            <div class="sig-visual" aria-hidden="true">
+              <div class="sig-telemetry-card">
+                <div class="sig-tel-head">
+                  <span>RouteGuard Preview</span>
+                  <span class="sig-tel-pill">Simulated Concept</span>
+                </div>
+                <div class="sig-tel-grid">
+                  <div class="sig-tel-stat">
+                    <strong>3-State</strong>
+                    <span>Safe, caution &amp; gap alerts</span>
+                  </div>
+                  <div class="sig-tel-stat">
+                    <strong>Multi-EV</strong>
+                    <span>Scooter, bike &amp; car profiles</span>
+                  </div>
+                  <div class="sig-tel-stat">
+                    <strong>Corridor</strong>
+                    <span>Compatible stop sequencing</span>
+                  </div>
+                  <div class="sig-tel-stat">
+                    <strong>Reserve</strong>
+                    <span>Safety buffer calculation</span>
+                  </div>
+                </div>
+                <div>
+                  <div style="display:flex; justify-content:space-between; font-size:0.74rem; color:#94A3B8; margin-bottom:7px;">
+                    <span>Route Confidence Monitor</span>
+                    <span style="color:var(--lime); font-weight:600;">Interactive Below</span>
+                  </div>
+                  <div class="sig-mini-bar"><div></div></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ROUTEGUARD INTERACTIVE DEMO SECTION
+         ====================================================================== -->
+    <section class="section routeguard-section" id="routeguard" aria-labelledby="rg-heading">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div class="section-head-main">
+            <span class="eyebrow eyebrow--dark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Introducing RouteGuard
+            </span>
+            <h2 class="section-heading" id="rg-heading">
+              Don't wait for the battery warning. <span class="muted">Plan ahead.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            RouteGuard helps EV drivers identify charging gaps along their journey and find suitable charging locations before their remaining range becomes a problem.
+          </p>
+        </div>
+
+        <!-- 3-Step Concept Strip -->
+        <div class="rg-steps reveal">
+          <div class="rg-step">
+            <span class="rg-step-num">01 — CONNECT</span>
+            <h3>Select vehicle &amp; battery</h3>
+            <p>Select your vehicle and provide its current battery percentage, or use a supported vehicle-data integration where available.</p>
+          </div>
+          <div class="rg-step">
+            <span class="rg-step-num">02 — ANALYSE</span>
+            <h3>Evaluate route range</h3>
+            <p>RouteGuard estimates remaining driving range and evaluates compatible charging locations along the selected route.</p>
+          </div>
+          <div class="rg-step">
+            <span class="rg-step-num">03 — ALERT</span>
+            <h3>Act before a gap</h3>
+            <p>If the next available compatible charging location is beyond a safe estimated range, RouteGuard recommends charging before continuing.</p>
+          </div>
+        </div>
+
+        <!-- Interactive Journey Planner Demo Panel -->
+        <div class="rg-workbench rg-state-danger reveal" id="rgWorkbench">
+          <!-- Left Control Column -->
+          <div class="rg-controls">
+            <div class="rg-panel-title">
+              <h3>RouteGuard Journey Planner</h3>
+              <span class="demo-chip">Prototype Demo</span>
+            </div>
+
+            <div class="rg-field">
+              <span class="rg-label">Vehicle Type</span>
+              <div class="rg-segmented" role="group" aria-label="Select vehicle type">
+                <button type="button" class="rg-seg-btn active" data-vehicle-type="scooter">Scooter</button>
+                <button type="button" class="rg-seg-btn" data-vehicle-type="motorcycle">Motorcycle</button>
+                <button type="button" class="rg-seg-btn" data-vehicle-type="car">Car</button>
+              </div>
+            </div>
+
+            <div class="rg-field">
+              <label class="rg-label" for="rgModel">Vehicle Model</label>
+              <select id="rgModel" class="rg-select"></select>
+            </div>
+
+            <div class="rg-field">
+              <div class="rg-label">
+                <label for="rgBattery">Current Battery</label>
+                <strong id="rgBatteryLabel">28%</strong>
+              </div>
+              <div class="rg-battery-box">
+                <div class="rg-battery-visual">
+                  <div class="battery-shell" aria-hidden="true">
+                    <div class="battery-fill" id="rgBatteryFill"></div>
+                  </div>
+                  <span class="battery-pct" id="rgBatteryPct">28%</span>
+                </div>
+                <input type="range" id="rgBattery" class="rg-slider" min="0" max="100" value="28" aria-label="Current battery percentage" />
+              </div>
+            </div>
+
+            <div class="rg-route-pair">
+              <div class="rg-field">
+                <label class="rg-label" for="rgOrigin">Current Location</label>
+                <input type="text" id="rgOrigin" class="rg-input" list="rgPlaces" value="Silchar" placeholder="Enter origin" />
+              </div>
+              <div class="rg-field">
+                <label class="rg-label" for="rgDest">Destination</label>
+                <input type="text" id="rgDest" class="rg-input" list="rgPlaces" value="Haflong" placeholder="Enter destination" />
+              </div>
+              <datalist id="rgPlaces">
+                <option value="Silchar"></option>
+                <option value="Haflong"></option>
+                <option value="Karimganj"></option>
+                <option value="Shillong"></option>
+                <option value="Guwahati"></option>
+                <option value="Kaziranga"></option>
+                <option value="Badarpur"></option>
+              </datalist>
+            </div>
+
+            <div class="rg-field rg-source-tabs">
+              <span class="rg-label">Battery Data Source</span>
+              <div class="rg-source-row" role="group" aria-label="Battery data source mode">
+                <button type="button" class="rg-src-btn active" data-source-mode="manual">Manual Input</button>
+                <button type="button" class="rg-src-btn" data-source-mode="simulated">Simulated</button>
+                <button type="button" class="rg-src-btn" data-source-mode="integration">Supported API</button>
+              </div>
+              <p class="rg-source-note" id="rgSourceNote">
+                Manual prototype mode: adjust the slider above to model your current state of charge. Not connected to live vehicle telemetry.
+              </p>
+            </div>
+
+            <div class="rg-btn-row">
+              <button type="button" class="btn btn--lime btn--sm" data-open-modal="finder">
+                Find Nearest Charger
+              </button>
+              <button type="button" class="btn btn--outline-light btn--sm" id="rgRecalcBtn">
+                Recalculate Journey
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Telemetry, Map & Alert Stage -->
+          <div class="rg-stage" id="rgStage">
+            <div class="rg-status-strip">
+              <div class="rg-kpi">
+                <div class="rg-kpi-label">Estimated Range</div>
+                <div class="rg-kpi-val" id="rgEstRange">24 km</div>
+                <div class="rg-kpi-sub" id="rgEffNote">Demo model · 28% SoC</div>
+              </div>
+              <div class="rg-kpi">
+                <div class="rg-kpi-label">Next Compatible Stop</div>
+                <div class="rg-kpi-val" id="rgNextDist">31 km</div>
+                <div class="rg-kpi-sub" id="rgNextConnector">Type-2 / AC Socket</div>
+              </div>
+              <div class="rg-kpi">
+                <div class="rg-kpi-label">Route Margin</div>
+                <div class="rg-kpi-val" id="rgMargin">-7 km</div>
+                <div class="rg-kpi-sub" id="rgTripTotal">Demo route: 108 km</div>
+              </div>
+              <div class="rg-kpi rg-kpi--status">
+                <div class="rg-kpi-label">RouteGuard Status</div>
+                <div class="rg-kpi-val" id="rgStatusBadge">Charging Gap</div>
+                <div class="rg-kpi-sub" id="rgUpdatedAt">Simulated estimate</div>
+              </div>
+            </div>
+
+            <!-- Simulated Corridor Map Visual -->
+            <div class="rg-map-card">
+              <div class="rg-map-head">
+                <div class="rg-map-title">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--lime)" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+                  <span id="rgMapRouteLabel">Silchar → Haflong Corridor (Simulated Map)</span>
+                </div>
+                <div class="rg-map-legend">
+                  <span><i class="rg-legend-dot" style="background:var(--lime)"></i>Reachable</span>
+                  <span><i class="rg-legend-dot" style="background:#F59E0B"></i>Caution</span>
+                  <span><i class="rg-legend-dot" style="background:#EF4444"></i>Gap Zone</span>
+                </div>
+              </div>
+
+              <div class="rg-map-svg-wrap">
+                <svg class="rg-map-svg" id="rgMapSvg" viewBox="0 0 720 196" role="img" aria-label="Simulated EV route corridor showing reachable range and charging station markers"></svg>
+              </div>
+
+              <div class="rg-station-info">
+                <span id="rgSelectedStopInfo">Recommended stop: <strong>EVLOOM Demo Hub — Kalain Corridor</strong> (31 km away · Demo availability: Host-updated)</span>
+                <span style="color:#94A3B8; font-size:0.74rem;">Click markers to inspect demo stops</span>
+              </div>
+            </div>
+
+            <!-- Notification Alert + Future Vehicle Display Concept -->
+            <div class="rg-alert-row">
+              <div class="rg-alert-card" role="status" aria-live="polite">
+                <div class="rg-alert-badge">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                  <span id="rgAlertTag">ROUTEGUARD ALERT</span>
+                </div>
+                <div class="rg-alert-title" id="rgAlertTitle">Charging gap detected ahead.</div>
+                <p class="rg-alert-text" id="rgAlertText">
+                  Charging gap detected. Your estimated range may not be sufficient to reach the next compatible charging location.
+                </p>
+                <p class="rg-alert-action" id="rgAlertAction">
+                  Recommended action: Find a charging location before continuing.
+                </p>
+              </div>
+
+              <div class="vehicle-display-mock">
+                <span class="vdm-tag">Future vehicle-display integration concept</span>
+                <div class="vdm-screen">
+                  <div class="vdm-left">
+                    <strong id="vdmHeadline">CHARGE BEFORE CONTINUING</strong>
+                    <span id="vdmSub">Next compatible stop: 31 km</span>
+                  </div>
+                  <div class="vdm-gauge">
+                    <b id="vdmRange">24</b>
+                    <small>EST. KM</small>
+                  </div>
+                </div>
+                <span style="font-size:0.71rem; color:#8D9FB5; line-height:1.4;">
+                  Concept mockup only. Websites cannot directly send alerts to built-in vehicle dashboards.
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Connectivity Honesty & Safety Note -->
+        <div class="rg-footnote-grid reveal">
+          <div class="rg-note-box">
+            <strong>Vehicle connectivity note:</strong> A standard web browser cannot universally read live battery levels over Bluetooth from every EV. This prototype uses manual entry and simulated telemetry. Future live integration is planned via supported OEM APIs, vehicle telematics or compatible Bluetooth/OBD hardware where made available.
+          </div>
+          <div class="rg-note-box">
+            <strong>Safety note:</strong> RouteGuard provides estimated guidance. Actual range depends on riding/driving style, terrain, speed, weather, battery condition and vehicle efficiency. Drivers must always follow their vehicle's battery warnings and manufacturer guidance.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         HOW EVLOOM WORKS SECTION
+         ====================================================================== -->
+    <section class="section section--white" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            How EVLOOM Works
+          </span>
+          <h2 class="section-heading" id="how-heading">
+            A simpler charging journey, <span class="muted">from search to settlement.</span>
+          </h2>
+        </div>
+
+        <div class="journey-tabs" role="tablist" aria-label="Select user journey">
+          <button type="button" class="journey-tab-btn active" role="tab" aria-selected="true" data-journey-tab="driver">Driver</button>
+          <button type="button" class="journey-tab-btn" role="tab" aria-selected="false" data-journey-tab="host">Host</button>
+          <button type="button" class="journey-tab-btn" role="tab" aria-selected="false" data-journey-tab="business">Business</button>
+        </div>
+
+        <div class="journey-grid reveal">
+          <!-- Driver -->
+          <div class="journey-col mobile-active" data-journey-panel="driver">
+            <div class="journey-head">
+              <h3 class="journey-role">Driver</h3>
+              <span class="journey-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </span>
+            </div>
+            <ol class="journey-steps">
+              <li class="journey-step"><span class="j-num">01.</span><span class="j-text">Register and select vehicle.</span></li>
+              <li class="journey-step"><span class="j-num">02.</span><span class="j-text">Search for charging locations.</span></li>
+              <li class="journey-step"><span class="j-num">03.</span><span class="j-text">Check compatibility and availability.</span></li>
+              <li class="journey-step"><span class="j-num">04.</span><span class="j-text">Book a suitable location.</span></li>
+              <li class="journey-step"><span class="j-num">05.</span><span class="j-text">Complete charging and payment.</span></li>
+              <li class="journey-step"><span class="j-num">06.</span><span class="j-text">Rate the experience.</span></li>
+            </ol>
+            <div class="journey-col-foot">
+              <button type="button" class="btn btn--outline btn--sm" data-open-modal="onboarding" data-onboard-role="driver">Join as Driver</button>
+            </div>
+          </div>
+
+          <!-- Host -->
+          <div class="journey-col" data-journey-panel="host">
+            <div class="journey-head">
+              <h3 class="journey-role">Host</h3>
+              <span class="journey-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>
+              </span>
+            </div>
+            <ol class="journey-steps">
+              <li class="journey-step"><span class="j-num">01.</span><span class="j-text">Register as a charging host.</span></li>
+              <li class="journey-step"><span class="j-num">02.</span><span class="j-text">Submit location and charger details.</span></li>
+              <li class="journey-step"><span class="j-num">03.</span><span class="j-text">Complete the listing process.</span></li>
+              <li class="journey-step"><span class="j-num">04.</span><span class="j-text">Set charging availability.</span></li>
+              <li class="journey-step"><span class="j-num">05.</span><span class="j-text">Receive and manage bookings.</span></li>
+              <li class="journey-step"><span class="j-num">06.</span><span class="j-text">Receive eligible settlements.</span></li>
+            </ol>
+            <div class="journey-col-foot">
+              <button type="button" class="btn btn--outline btn--sm" data-open-modal="onboarding" data-onboard-role="host">Become a Host</button>
+            </div>
+          </div>
+
+          <!-- Business Partner -->
+          <div class="journey-col" data-journey-panel="business">
+            <div class="journey-head">
+              <h3 class="journey-role">Business Partner</h3>
+              <span class="journey-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 20v-4h8v4"/><path d="M8 8h.01M12 8h.01M16 8h.01M8 12h.01M12 12h.01M16 12h.01"/></svg>
+              </span>
+            </div>
+            <ol class="journey-steps">
+              <li class="journey-step"><span class="j-num">01.</span><span class="j-text">Register business location.</span></li>
+              <li class="journey-step"><span class="j-num">02.</span><span class="j-text">Submit charging infrastructure details.</span></li>
+              <li class="journey-step"><span class="j-num">03.</span><span class="j-text">Set operating availability.</span></li>
+              <li class="journey-step"><span class="j-num">04.</span><span class="j-text">Receive customer discovery and bookings.</span></li>
+              <li class="journey-step"><span class="j-num">05.</span><span class="j-text">Manage performance through the dashboard.</span></li>
+            </ol>
+            <div class="journey-col-foot">
+              <button type="button" class="btn btn--outline btn--sm" data-open-modal="onboarding" data-onboard-role="business">Partner With EVLOOM</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         MEMBERSHIP / SUBSCRIPTION CAROUSEL
+         ====================================================================== -->
+    <section class="section membership-section" id="membership" aria-labelledby="membership-heading">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div class="section-head-main">
+            <span class="eyebrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+              Membership Plans
+            </span>
+            <h2 class="section-heading" id="membership-heading">
+              The right plan for <span class="muted">every side of the network.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Whether you drive, host or manage a charging location, EVLOOM has a plan designed around your needs.
+          </p>
+        </div>
+
+        <div class="membership-controls-bar reveal">
+          <div class="billing-toggle" role="group" aria-label="Billing frequency">
+            <button type="button" class="billing-btn active" data-billing="monthly" aria-pressed="true">Monthly</button>
+            <button type="button" class="billing-btn" data-billing="annual" aria-pressed="false">
+              Annual <span class="save-tag">Save ~25%</span>
+            </button>
+          </div>
+
+          <div class="carousel-nav-group">
+            <button type="button" class="carousel-arrow" id="carouselPrev" aria-label="Previous membership plans">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="carousel-arrow" id="carouselNext" aria-label="Next membership plans">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-bleed viewport showing partial next card -->
+      <div class="membership-viewport" id="membershipViewport" tabindex="0" aria-label="Membership plans carousel, swipe or use arrow keys to browse">
+        <div class="membership-track" id="membershipTrack">
+          <!-- Populated from EVLOOM_CONFIG.plans in js/app.js -->
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="carousel-footer">
+          <div class="carousel-dots" id="carouselDots" aria-label="Plan pagination"></div>
+          <p class="pricing-disclaimer">
+            Pricing is illustrative for demonstration. Click any card to highlight or select a plan to preview onboarding.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         GUIDE SECTION
+         ====================================================================== -->
+    <section class="section section--white" id="guide" aria-labelledby="guide-heading">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div class="section-head-main">
+            <span class="eyebrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              EVLOOM Guide
+            </span>
+            <h2 class="section-heading" id="guide-heading">
+              Everything you need <span class="muted">to get moving.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            A straightforward guide to using the EVLOOM charging network.
+          </p>
+        </div>
+
+        <div class="guide-grid">
+          <article class="guide-card reveal">
+            <span class="guide-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            </span>
+            <h3>Driver Guide</h3>
+            <ul class="guide-list">
+              <li>How to find charging locations.</li>
+              <li>How to check vehicle compatibility.</li>
+              <li>How to book a charging session.</li>
+              <li>How to use RouteGuard.</li>
+              <li>How to manage subscriptions.</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--sm" data-open-guide="driver">
+              Explore Driver Guide
+              <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </button>
+          </article>
+
+          <article class="guide-card reveal reveal-delay-1">
+            <span class="guide-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/><path d="M12 14v3"/></svg>
+            </span>
+            <h3>Host Guide</h3>
+            <ul class="guide-list">
+              <li>How to register as a host.</li>
+              <li>How to list charging equipment.</li>
+              <li>How to manage availability.</li>
+              <li>How booking settlements work.</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--sm" data-open-guide="host">
+              Explore Host Guide
+              <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </button>
+          </article>
+
+          <article class="guide-card reveal reveal-delay-2">
+            <span class="guide-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10"/><path d="M7 12h6"/><path d="M7 16h4"/></svg>
+            </span>
+            <h3>Business Guide</h3>
+            <ul class="guide-list">
+              <li>How to register a commercial location.</li>
+              <li>How to add charging facilities.</li>
+              <li>How to manage bookings.</li>
+              <li>How to access business analytics.</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--sm" data-open-guide="business">
+              Explore Business Guide
+              <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         FAQ SECTION
+         ====================================================================== -->
+    <section class="section section--cloud" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-aside reveal">
+            <span class="eyebrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              Frequently Asked Questions
+            </span>
+            <h2 class="section-heading" id="faq-heading">
+              Questions?<br /><span class="muted">We've got answers.</span>
+            </h2>
+            <p class="section-lead" style="font-size:0.98rem;">
+              Clear, straightforward details on how EVLOOM connects drivers, hosts, businesses and route-planning assistance.
+            </p>
+            <div class="faq-help-card">
+              <h4>Want to discuss a location or partnership?</h4>
+              <p>Submit an expression of interest through our prototype onboarding form and select Business Partner.</p>
+              <button type="button" class="btn btn--navy btn--sm" data-open-modal="onboarding" data-onboard-role="business" style="align-self:flex-start;">
+                Contact Network Team
+              </button>
+            </div>
+          </div>
+
+          <div class="faq-list reveal reveal-delay-1" id="faqList">
+            <!-- Populated from EVLOOM_CONFIG.faqs in js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         FINAL CTA SECTION
+         ====================================================================== -->
+    <section class="final-cta" aria-labelledby="cta-heading">
+      <div class="final-cta-bg" aria-hidden="true">
+        <svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;opacity:0.55;" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="ctaLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#B9F227" stop-opacity="0"/>
+              <stop offset="55%" stop-color="#B9F227" stop-opacity="0.6"/>
+              <stop offset="100%" stop-color="#B9F227" stop-opacity="0.08"/>
+            </linearGradient>
+            <linearGradient id="ctaGridFade" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1E2F4A" stop-opacity="0.0"/>
+              <stop offset="55%" stop-color="#1E2F4A" stop-opacity="0.35"/>
+              <stop offset="100%" stop-color="#0B1220" stop-opacity="0.9"/>
+            </linearGradient>
+          </defs>
+          <path d="M0 440 Q420 260 880 310 T1440 165" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+          <path d="M0 480 Q460 280 920 330 T1440 190" fill="none" stroke="url(#ctaLine)" stroke-width="2.5"/>
+          <path d="M0 510 Q520 330 980 365 T1440 245" fill="none" stroke="rgba(148,163,184,0.12)" stroke-width="1.2"/>
+          <path d="M760 0 V520 M920 0 V520 M1080 0 V520 M1240 0 V520 M640 260 H1440 M580 340 H1440 M520 420 H1440" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+          <rect x="0" y="0" width="1440" height="520" fill="url(#ctaGridFade)"/>
+          <circle cx="1140" cy="285" r="7" fill="#B9F227"/>
+          <circle cx="1140" cy="285" r="22" fill="none" stroke="rgba(185,242,39,0.35)" stroke-width="1.5"/>
+          <circle cx="1140" cy="285" r="46" fill="none" stroke="rgba(185,242,39,0.14)" stroke-width="1"/>
+          <circle cx="910" cy="328" r="4" fill="#FFFFFF" opacity="0.65"/>
+        </svg>
+      </div>
+      <div class="final-cta-overlay" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="final-cta-inner reveal">
+          <span class="eyebrow eyebrow--dark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            EVLOOM Network
+          </span>
+          <h2 id="cta-heading">Your next charge <span>starts here.</span></h2>
+          <p>
+            Join a connected EV charging ecosystem built to make discovering, accessing and managing charging locations easier.
+          </p>
+          <div class="final-cta-actions">
+            <button type="button" class="btn btn--lime" data-open-modal="finder">
+              Find Charging
+              <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </button>
+            <button type="button" class="btn btn--outline-light" data-open-modal="onboarding" data-onboard-role="business">
+              Become a Network Partner
+            </button>
+            <button type="button" class="btn btn--ghost-light" data-open-modal="onboarding" data-onboard-role="host">
+              List Your Charging Location →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-brand-lockup" aria-label="EVLOOM Home">
+            <img src="assets/images/evloom-logo.png" alt="EVLOOM logo" width="42" height="42" />
+            <span class="footer-brand-name">EVLOOM</span>
+          </a>
+          <p class="footer-tagline">Powering Every Mile.</p>
+          <p class="footer-desc">A connected EV charging access network bringing drivers, hosts and commercial destinations together.</p>
+          <div class="footer-socials" aria-label="Social media channels">
+            <button type="button" class="social-btn" data-social="Instagram" aria-label="Instagram placeholder">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </button>
+            <button type="button" class="social-btn" data-social="LinkedIn" aria-label="LinkedIn placeholder">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </button>
+            <button type="button" class="social-btn" data-social="YouTube" aria-label="YouTube placeholder">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#routeguard">RouteGuard</a></li>
+            <li><a href="#membership">Membership</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>For Users</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-open-guide="driver">Driver Guide</button></li>
+            <li><button type="button" data-open-guide="host">Host Guide</button></li>
+            <li><button type="button" data-open-guide="business">Business Guide</button></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Network</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-open-service="homehost">HomeHost</button></li>
+            <li><button type="button" data-open-service="partnerpoint">PartnerPoint</button></li>
+            <li><button type="button" data-open-service="trailhub">TrailHub</button></li>
+            <li><button type="button" data-open-modal="onboarding" data-onboard-role="business">Partner With Us</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-list">
+            <div>Email: <span class="placeholder">[Insert official email]</span></div>
+            <div>Phone: <span class="placeholder">[Insert contact number]</span></div>
+            <div>Location: Silchar, Assam, India</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 EVLOOM. All rights reserved.</p>
+        <div class="footer-legal">
+          <button type="button" data-open-legal="privacy">Privacy Policy</button>
+          <button type="button" data-open-legal="terms">Terms and Conditions</button>
+          <button type="button" data-open-legal="refund">Refund Policy</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       MODALS
+       ====================================================================== -->
+  <!-- Onboarding / Get Started Modal -->
+  <div class="modal-backdrop" id="modal-onboarding" role="dialog" aria-modal="true" aria-labelledby="onboardingTitle">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div class="modal-head-copy">
+          <h3 id="onboardingTitle">Get Started with EVLOOM</h3>
+          <p id="onboardingSubtitle">Create a prototype account request for your role on the network.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-tabs" role="tablist" aria-label="Account role">
+          <button type="button" class="modal-tab active" data-onboard-tab="driver">Driver</button>
+          <button type="button" class="modal-tab" data-onboard-tab="host">Host</button>
+          <button type="button" class="modal-tab" data-onboard-tab="business">Business</button>
+        </div>
+
+        <form id="onboardingForm" class="form-grid">
+          <div class="form-field">
+            <label for="obName">Full Name</label>
+            <input type="text" id="obName" class="form-input" placeholder="e.g. Aarav Das" required />
+          </div>
+          <div class="form-field">
+            <label for="obEmail">Email Address</label>
+            <input type="email" id="obEmail" class="form-input" placeholder="you@example.com" required />
+          </div>
+          <div class="form-field">
+            <label for="obCity">City / Corridor</label>
+            <input type="text" id="obCity" class="form-input" placeholder="e.g. Silchar, Assam" required />
+          </div>
+          <div class="form-field">
+            <label for="obPlan">Selected Plan (Illustrative)</label>
+            <select id="obPlan" class="form-input"></select>
+          </div>
+          <div class="form-field form-field--full" id="obDynamicWrap">
+            <label for="obDetail" id="obDetailLabel">Primary EV Type / Model</label>
+            <input type="text" id="obDetail" class="form-input" placeholder="e.g. Electric Scooter, Motorcycle or Car" />
+          </div>
+          <div class="form-field form-field--full">
+            <div class="form-note">
+              <strong>Prototype Notice:</strong> Submissions are handled locally in this demonstration interface. No personal data is sent to an external server or charged.
+            </div>
+          </div>
+          <div class="form-field form-field--full">
+            <button type="submit" class="btn btn--navy" style="width:100%;">Submit Demo Registration</button>
+          </div>
+        </form>
+        <div id="onboardingSuccess" class="form-success" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo Login Modal -->
+  <div class="modal-backdrop" id="modal-login" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div class="modal-head-copy">
+          <h3 id="loginTitle">Demo Login</h3>
+          <p>Prototype sign-in interface — no live authentication backend connected.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form id="loginForm" class="form-grid">
+          <div class="form-field form-field--full">
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" class="form-input" placeholder="demo@evloom.example" required />
+          </div>
+          <div class="form-field form-field--full">
+            <label for="loginPass">Password (Demo)</label>
+            <input type="password" id="loginPass" class="form-input" placeholder="Enter any demo password" required />
+          </div>
+          <div class="form-field form-field--full">
+            <button type="submit" class="btn btn--lime" style="width:100%;">Continue to Demo Preview</button>
+          </div>
+        </form>
+        <div id="loginSuccess" class="form-success" hidden></div>
+        <p style="font-size:0.84rem; color:var(--slate); text-align:center;">
+          New to EVLOOM? <button type="button" style="font-weight:700; color:var(--navy); text-decoration:underline;" data-open-modal="onboarding" data-onboard-role="driver">Create a demo profile</button>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Explore Charging / Finder Modal -->
+  <div class="modal-backdrop" id="modal-finder" role="dialog" aria-modal="true" aria-labelledby="finderTitle">
+    <div class="modal-dialog modal-dialog--wide">
+      <div class="modal-head">
+        <div class="modal-head-copy">
+          <h3 id="finderTitle">Explore Charging Locations (Demo)</h3>
+          <p>Sample prototype entries illustrating compatibility and host-updated vs integrated status labels.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="finder-filters" id="finderFilters" role="group" aria-label="Filter demo chargers">
+          <button type="button" class="filter-chip active" data-station-filter="all">All Demo Stops</button>
+          <button type="button" class="filter-chip" data-station-filter="HomeHost">HomeHost</button>
+          <button type="button" class="filter-chip" data-station-filter="PartnerPoint">PartnerPoint</button>
+          <button type="button" class="filter-chip" data-station-filter="TrailHub">TrailHub</button>
+          <button type="button" class="filter-chip" data-station-filter="fast">DC Fast</button>
+        </div>
+        <div class="station-list" id="stationList"></div>
+        <div class="form-note">
+          <strong>Honesty note:</strong> Locations shown above are illustrative demo records. Real-time charger availability is only displayed when connected to an integrated station feed; otherwise status is host-updated.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Guide / Service / Legal Detail Modal -->
+  <div class="modal-backdrop" id="modal-detail" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="modal-dialog modal-dialog--wide">
+      <div class="modal-head">
+        <div class="modal-head-copy">
+          <h3 id="detailTitle">EVLOOM Details</h3>
+          <p id="detailSubtitle"></p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="detailBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
